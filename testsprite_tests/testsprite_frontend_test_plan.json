@@ -1,0 +1,740 @@
+[
+  {
+    "id": "TC001",
+    "title": "Jump to Projects section and highlight becomes active",
+    "description": "Verifies clicking the 'Projects' navigation link scrolls to the Projects section and highlights the Projects nav item.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Projects\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Jump to About section and highlight becomes active",
+    "description": "Verifies clicking the 'About' navigation link scrolls to the About section and highlights the About nav item.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"About\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"About section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"About navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Jump to Skills section and highlight becomes active",
+    "description": "Verifies clicking the 'Skills' navigation link scrolls to the Skills section and highlights the Skills nav item.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Skills\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Skills section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Skills navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Scroll updates active navigation highlight to Projects",
+    "description": "Verifies that manual scrolling changes the active navigation state when the Projects section enters view.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to \"Projects section\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "Scroll updates active navigation highlight to Experience",
+    "description": "Verifies that manual scrolling changes the active navigation state when the Experience section enters view.",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to \"Experience section\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Experience section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Experience navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Experience navigation link fails to scroll and highlight remains unchanged (negative flow)",
+    "description": "Verifies that clicking 'Experience' does not scroll, does not change section in view, and does not change the active navigation highlight (as described in the negative user flow).",
+    "category": "Navigation",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Projects\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Experience\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Rapidly switching navigation targets ends on the last clicked section",
+    "description": "Verifies quick successive clicks on navigation links ultimately scroll to the last selected section and sets the correct highlight.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"About\" in the top navigation"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Projects\" in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects navigation item is highlighted/active\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Navigation remains visible and usable after scrolling down the page",
+    "description": "Verifies the top navigation is still visible after scrolling and can be used to jump back to the Hero/top section.",
+    "category": "Navigation",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to \"Contact section\""
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Top navigation\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on \"Home\" (or \"Hero\") in the top navigation"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Hero section\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "View Hero and scroll through About, Skills, and Projects sections with visible content",
+    "description": "Verifies the main sections render on the home page and remain visible as the user scrolls through the portfolio.",
+    "category": "Sections",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Hero\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"About\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"About\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Skills\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Skills\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Projects\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Projects\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Hero section core content is visible on initial load",
+    "description": "Verifies the Hero section presents key portfolio content when the page first loads.",
+    "category": "Sections",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Hero section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Primary headline in Hero\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Short intro/summary text in Hero\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Primary call-to-action button/link in Hero\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC011",
+    "title": "About section becomes visible and appears populated after scrolling",
+    "description": "Verifies the About section is reachable by scrolling and shows its content in the viewport.",
+    "category": "Sections",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"About\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"About section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"About description text\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"About section heading\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC012",
+    "title": "Skills section shows a skills list and progress indicators when in view",
+    "description": "Verifies the Skills section content is visible and includes skill items and progress-style indicators.",
+    "category": "Sections",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Skills\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Skills section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one skill item\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one skill progress indicator\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Skills\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC013",
+    "title": "Projects section displays project cards and supports basic interaction",
+    "description": "Verifies project cards are rendered and a user can interact with a project card without navigation errors.",
+    "category": "Sections",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Projects\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Projects section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one project card\" is visible"
+      },
+      {
+        "type": "action",
+        "description": "Click on the first visible project card"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Project details content\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC014",
+    "title": "Experience section is reachable and shows timeline/entries",
+    "description": "Verifies the Experience section is present and displays at least one experience entry when scrolled into view.",
+    "category": "Sections",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Experience\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Experience section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one experience entry\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Experience\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC015",
+    "title": "Contact section is visible and displays the in-page contact form",
+    "description": "Verifies the Contact section is reachable and the form fields are visible to the user.",
+    "category": "Sections",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Contact\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact form\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Name field\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Email field\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Message field\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC016",
+    "title": "Skills animation degraded state: skills still appear (non-blocking)",
+    "description": "Verifies that even if skills animations are static or fail to play, the Skills content still renders and is readable.",
+    "category": "Sections",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the \"Skills\" section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Skills section\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one skill item\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"At least one skill progress indicator\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Skills\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC017",
+    "title": "Submit contact form successfully with valid inputs",
+    "description": "Verifies a visitor can submit the contact form with valid name, email, and message and sees a success confirmation.",
+    "category": "Contact Form",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact\" section is visible"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Alex Tester\" into the name field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"alex.tester@example.com\" into the email field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Hello! This is a test message from the portfolio contact form.\" into the message field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Thank you\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC018",
+    "title": "Show validation error for invalid email format",
+    "description": "Verifies an invalid email prevents submission and an email validation error is shown.",
+    "category": "Contact Form",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact\" section is visible"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Alex Tester\" into the name field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"not-an-email\" into the email field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Testing invalid email validation.\" into the message field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"email\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC019",
+    "title": "Prevent submission when message is empty",
+    "description": "Verifies leaving the message empty triggers a required-field validation error and blocks submission.",
+    "category": "Contact Form",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact\" section is visible"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Alex Tester\" into the name field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"alex.tester@example.com\" into the email field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"required\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC020",
+    "title": "Show validation when name is missing",
+    "description": "Verifies leaving the name empty triggers a required-field validation error and submission does not complete.",
+    "category": "Contact Form",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact\" section is visible"
+      },
+      {
+        "type": "action",
+        "description": "Type \"alex.tester@example.com\" into the email field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Testing missing name validation.\" into the message field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"required\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC021",
+    "title": "Show validation when email is missing",
+    "description": "Verifies leaving the email empty triggers a required-field validation error and blocks submission.",
+    "category": "Contact Form",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify element \"Contact\" section is visible"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Alex Tester\" into the name field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Testing missing email validation.\" into the message field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"required\" is visible"
+      }
+    ]
+  },
+  {
+    "id": "TC022",
+    "title": "Successful submission clears or resets user input state",
+    "description": "Verifies that after a successful submit, the UI indicates completion and the form is reset (fields cleared or submit state updated).",
+    "category": "Contact Form",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to /"
+      },
+      {
+        "type": "action",
+        "description": "Scroll to the Contact section"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Alex Tester\" into the name field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"alex.tester@example.com\" into the email field"
+      },
+      {
+        "type": "action",
+        "description": "Type \"Testing that the form resets after successful submission.\" into the message field"
+      },
+      {
+        "type": "action",
+        "description": "Click the submit button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Thank you\" is visible"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text \"Send\" is visible"
+      }
+    ]
+  }
+]

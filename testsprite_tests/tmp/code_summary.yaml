@@ -1,0 +1,46 @@
+version: "2"
+type: frontend
+tech_stack:
+  - React 19
+  - Next.js 16
+  - TailwindCSS 4
+  - Framer Motion
+  - GSAP
+  - Three.js
+routes:
+  - path: /
+    file: src/app/page.tsx
+    auth_required: false
+    description: Portfolio Home Page
+features:
+  - name: Navigation
+    description: Provide navigation to different sections of the portfolio page
+    files:
+      - src/components/ui/Navigation.tsx
+    entry_route: /
+    user_interactions:
+      - Click navigation links
+      - Scroll to view navigation state changes
+  - name: Sections
+    description: Hero, About, Skills, Projects, Experience, and Contact sections display information.
+    files:
+      - src/app/page.tsx
+      - src/components/sections/Hero.tsx
+      - src/components/sections/About.tsx
+      - src/components/sections/Skills.tsx
+      - src/components/sections/Projects.tsx
+      - src/components/sections/Experience.tsx
+      - src/components/sections/Contact.tsx
+    entry_route: /
+    user_interactions:
+      - View portfolio information
+      - Scroll down to see animations
+  - name: Contact Form
+    description: User contact form to send messages
+    files:
+      - src/components/sections/Contact.tsx
+    entry_route: /
+    user_interactions:
+      - Fill name, email, and message
+      - Click submit button
+known_limitations: []

@@ -1,0 +1,18 @@
+{
+  "status": "commited",
+  "type": "frontend",
+  "scope": "codebase",
+  "localEndpoint": "http://localhost:3000",
+  "executionArgs": {
+    "projectName": "praveensingh00",
+    "projectPath": "/Users/praveensingh/Desktop/praveensingh00",
+    "testIds": [],
+    "additionalInstruction": "",
+    "serverMode": "development",
+    "envs": {
+      "API_KEY": "sk-user-7iAZpSx-4UH3fpUZI4vZtKBh6Z8t7gYWweeJ1dMxE0EwrUyOfaW2rzjABA-rqCPRlXw9IgCEMgGY3_mlSomhlVnC0BnoAOW0fv0PQ13h00gLQAnsoiCyJb9T79JuZui7_wI"
+    }
+  },
+  "serverPort": 51353,
+  "proxy": "http://4894d0c1-ef78-4320-91d2-d06810d1d9b8:Ja4cXiwfSGEDAxh8uqUPdPiLDOVA3dtd@tun.testsprite.com:8080"
+}
